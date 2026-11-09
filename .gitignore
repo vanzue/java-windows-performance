@@ -1,0 +1,40 @@
+# Local environments, tools, downloads, and raw evidence.
+.tools/
+.work/
+.venv/
+artifacts/
+results/local/
+__pycache__/
+*.py[cod]
+
+# Traces and dumps require a separate publication review.
+*.etl
+*.jfr
+*.binlog
+*.hprof
+*.dmp
+hs_err_pid*
+
+# Generated outputs and downloaded binaries.
+target/
+build/
+*.class
+*.jar
+*.exe
+*.dll
+*.msi
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Local configuration and credentials.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+.DS_Store
+Thumbs.db
