@@ -1,7 +1,7 @@
 # Measurement methodology
 
 This defines requirements for future studies. It does not certify any existing
-measurement; no results have been imported.
+measurement; raw study artifacts have not been imported.
 
 ## Define the workload before measuring
 

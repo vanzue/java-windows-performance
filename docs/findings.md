@@ -1,6 +1,8 @@
 # Findings index
 
-No findings or historical measurements have been imported.
+The [draft research summary](investigations/2026-11-09-java-windows-performance-summary.md)
+collects the current findings and corrections. Raw study artifacts have not
+been imported; the formal finding-ID index remains to be populated.
 
 Each future entry should include:
 

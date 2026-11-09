@@ -4,11 +4,18 @@ Reproducible investigations of Java build and runtime performance on Windows,
 with explicitly scoped cross-platform controls and evidence-backed optimization
 proposals.
 
-**Status: repository skeleton only.** No benchmark results, traces, optimization
-claims, or runnable measurement tools have been imported.
+**Status: methodology templates and draft research reports.** Raw study
+artifacts, traces, and runnable measurement tools have not been imported.
+No workload optimization has a validated performance improvement yet.
 
 ## Reading guide
 
+- [Research results and performance gaps, 9 November 2026](docs/investigations/2026-11-09-java-windows-performance-summary.md):
+  PetClinic and Dubbo baselines, HOBL workload reruns, gap attribution,
+  observer corrections, and unresolved questions.
+- [PetClinic HOBL and Dev Drive comparisons](docs/investigations/2026-11-09-petclinic-hobl-comparison.md):
+  Windows NTFS, WSL2, partial and full Dev Drive placement, and retained
+  run-to-run variability.
 - [Methodology](docs/methodology.md): measurement boundaries, comparability,
   accounting, and publication rules.
 - [Findings](docs/findings.md): the future index of supported, provisional, and

@@ -1,6 +1,9 @@
 # Optimization ideas
 
-No optimization proposals have been imported or validated.
+Candidate directions are described in the
+[draft research summary](investigations/2026-11-09-java-windows-performance-summary.md).
+No workload optimization has a validated performance improvement yet; detailed
+proposal entries remain to be populated here.
 
 Use the following structure for each future proposal:
 
