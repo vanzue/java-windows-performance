@@ -6,10 +6,15 @@ proposals.
 
 **Status: methodology templates and draft research reports.** Raw study
 artifacts, traces, and runnable measurement tools have not been imported.
-No workload optimization has a validated performance improvement yet.
+A PetClinic confirmation narrowed the Windows/Mac test gap by 1.407 s with
+Tier 1 in the Surefire fork only. The newer full-volume diagnostic has not
+established another optimization.
 
 ## Reading guide
 
+- [PetClinic Windows/Mac progress, 1 December 2026](docs/investigations/2026-12-01-petclinic-full-volume.md):
+  verified change, remaining build and startup gaps, five-round volume baselines,
+  Windows trace acceptance, and the missing Mac diagnostic.
 - [Research results and performance gaps, 9 November 2026](docs/investigations/2026-11-09-java-windows-performance-summary.md):
   PetClinic and Dubbo baselines, HOBL workload reruns, gap attribution,
   observer corrections, and unresolved questions.
