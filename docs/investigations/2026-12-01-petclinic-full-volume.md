@@ -95,6 +95,18 @@ timing. It does not change validation or the workload. The two Windows and
 one Mac attempt archives (prep and workload, 87 files) were checked by
 relative path, size and SHA-256. Raw logs and system-wide traces stay private.
 
+### Downloadable trace evidence
+
+| Export | Scope and interpretation |
+|---|---|
+| [Windows ETL health](../../results/2026-12-01-petclinic-full-volume/etl-health.csv) | File size and total lost-buffer/event counts from `xperf -a tracestats`. The earlier power recording and the full-ReFS recording are different profiles. Zero reported loss does not establish JVM stack coverage or scheduling attribution. |
+| [Windows and Mac JFR intervals](../../results/2026-12-01-petclinic-full-volume/paired-hibernate-jfr.csv) | Five measured pairs, stock coverage and probes on. One `SessionFactoryBuilderImpl.build` on the test-fork main thread in `PetClinicConcurrencyTests`; **not** the Maven build. `load_union_ns` merges nested class-load intervals; `outside_ns` is the rest of the same wall interval. `cpu_ns` overlaps both. `count`, `zero` and `unique_names` count load events, zero-duration events and distinct loaded class names. |
+| [Windows and Mac startup probes](../../results/2026-12-01-petclinic-full-volume/paired-startup-spans.csv) | Earlier five-round Tier 1 probe-on cohort. Windows and Mac columns are means in seconds; `gap` is Windows minus Mac, and columns `1` through `5` give that difference per pair. `window` totals nine startup windows; `stage:bean` and `stage:post` are nested within it. These are method probes, not ETL samples. |
+
+These are reviewed aggregates, not raw trace downloads. There is no matching
+Mac Instruments recording for the full-ReFS diagnostic; the older paired JFR
+and startup exports cannot fill that missing observation.
+
 The accepted Windows package recording contains 14 Maven goal invocations,
 2 `enterTrees` and 48 `attribute` calls; the test parent has 11 goals. The
 fork shows 54 JUnit test-body and 1,432 `doCreateBean` invocations. These are
