@@ -12,6 +12,9 @@ established another optimization.
 
 ## Reading guide
 
+- [Apache Dubbo: narrowing the Windows/WSL2 build gap, 4 December 2026](docs/investigations/2026-12-04-dubbo-build-gap.md):
+  from forked javac and repeated Git calls to an optimized ReFS build; paired results,
+  output-equivalence checks, and the remaining file-open and path-resolution costs.
 - [PetClinic Windows/Mac progress, 1 December 2026](docs/investigations/2026-12-01-petclinic-full-volume.md):
   verified change, remaining build and startup gaps, five-round volume baselines,
   Windows trace acceptance, and the missing Mac diagnostic.
